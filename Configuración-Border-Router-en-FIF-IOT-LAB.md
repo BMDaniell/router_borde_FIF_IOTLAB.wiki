@@ -83,3 +83,38 @@ Para lo cual se hace uso del comando `scp` con el cual se puede copiar archivos 
 
 ![image](https://user-images.githubusercontent.com/59983109/203707801-a19a562d-a1f8-494e-95d5-106a04310af2.png)
 
+`you@yourpc:~$ scp dbenavid@strasbourg.iot-lab.info:/senslab/users/dbenavid/iot-lab/parts/RIOT/examples/gnrc_border_router/bin/openmote-b/gnrc_border_router.elf /home/daniel/Documentos/iot_prueba/gnrc_border_router.elf`
+![image](https://user-images.githubusercontent.com/59983109/203709414-9604a073-f18b-439a-ab75-0bad030207ff.png)
+
+## Firmware para nodos clientes
+Ya que para el experimento se cuenta con dos nodos que actuarán como clientes, es necesario compilar el firmware que se cargará en ellos. Así para esta ocasión haremos uso del ejemplo `gnrc_networking`.
+Como primer paso es necesario dirigirnos al directorio que contiene el ejemplo de la misma forma como se lo realizo para el firmware para el Border Router sin embargo en esta ocasión se seleccionara un ejemplo diferente.Lo que se mantendrá es la configuración del canal 21 igual que en el del de Router.
+
+```
+<login>@<site>~$ cd iot-lab/parts/RIOT/examples/gnrc_networking
+<login>@<site>~$ source /opt/riot.source
+<login>@<site>~$ make DEFAULT_CHANNEL=21 BOARD=openmote-b clean all
+<login>@<site>~$ scp dbenavid@strasbourg.iot-lab.info:/senslab/users/dbenavid/iot-lab/parts/RIOT/examples/gnrc_networking/bin/openmote-b/gnrc_networking.elf /home/daniel/Documentos/iot_prueba/gnrc_networking.elf
+```
+![image](https://user-images.githubusercontent.com/59983109/203713708-f14ecb6e-1123-45f1-a1b0-6f5059d1a2e7.png)
+![image](https://user-images.githubusercontent.com/59983109/203713801-d10c949e-9863-43d0-a74e-36487de01a3c.png)
+
+Una vez creados los firmware tanto del Border Router como de los nodos clientes se procede a crear el laboratorio y cargarlos en los nodos creados en este.
+![image](https://user-images.githubusercontent.com/59983109/203714407-92a0385f-3b8f-4dcd-a332-19c2df558241.png)
+
+## Experimento en FIT IOT-LAB
+Una vez realizadas las configuraciones y creación de los archivos firmware se procede con la creación del experimento, para ello desde el portal principal seleccionamos "Nuevo experimento", luego ubicamos el nombre y tiempo de ejecución, más adelante seleccionamos los nodos, asegurándonos que sean el hardware OpenMote-b y que se encuentren en el banco de pruebas de Strasbourg, además, se sugiere se seleccionar nodos que se encuentren libres (alive), finalmente, en visualización de experimento, identificamos el número del nodo que asignaremos como router de borde, en este caso asignaremos al nodo openmoteb-5.
+![image](https://user-images.githubusercontent.com/59983109/203715230-ae991e59-575c-4000-b916-7fbdc98fbe9f.png)
+![image](https://user-images.githubusercontent.com/59983109/203715403-338b4c77-c1e3-4413-8d16-fdfd6d7907f5.png)
+![image](https://user-images.githubusercontent.com/59983109/203715831-646f9f09-5f50-4b44-9f56-a82214460c92.png)
+
+
+
+
+
+## Configuración de red para el Router de Borde
+## Asignación y carga de firmware en nodos clientes y Router de Borde creados.
+* Router de Borde
+* Nodos cliente
+## Verificación y Finalización del Experimento
+
