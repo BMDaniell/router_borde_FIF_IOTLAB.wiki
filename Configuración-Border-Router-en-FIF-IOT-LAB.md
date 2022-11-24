@@ -1,0 +1,43 @@
+# Emulación y configuración de Border Router usando nodos OpenMote-b en el sitio de pruebas Strasbourg del laboratorio FIF IOT-LAB
+![image](https://user-images.githubusercontent.com/59983109/203699009-000d6ea1-7ff1-48b1-9cef-bcd2b33ddfe7.png)
+
+**Hardware components**
+- Laptop
+
+**Software OSs, Apps and online services**
+
+- Maquina Virtual Linux
+- FIT IOT-LAB
+
+### Enlaces Útiles :
+
+- [Información de código](https://iot-lab.github.io/docs/os/riot/)
+- Video Tutorial
+### Visión General
+
+Este es un proyecto realizado para la asignatura de Internet de las Cosas, en la Universidad Técnica del Norte. El objetivo del mismo es visualizar la emulación de una pequeña red de sensores a fin de comprender su funcionamiento y aplicación, en esta ocasión con la ayuda del laboratorio virtual FIF IOT-LAB el cual brinda una alternativa para lograr acceder a las 
+
+configuraciones de hardware reales y lograr visualizar su funcionamiento. En la topología se plantea tres nodos de los cuales uno tomara el papel de Router de Borde y dos restantes de nodos clientes, el router de borde asignara mediante DHCP un direccionamiento a cada nodo cliente a fin de facilitar la comunicación entre estos. El hardware usado será OpenMote-b con el sistema operativo RIOT OS. A continuación se mostrara paso a paso cada una de las configuraciones y la verificación de conexión final.
+
+### Conexión y Habilitación SSH desde la maquina virtual Debian hacia las opciones de prueba Strasbourg.
+En primera instancia es necesario contar con una cuenta en un laboratorio de virtualización para el presente se ha optado por la opción de FIF IOT-LAB.
+
+Una vez creada la cuenta se procede a generar las llaves SSH desde la terminal de comandos de la maquina Linux seleccionada en este caso (Debian). [Enlace](https://www.iot-lab.info/legacy/tutorials/ssh-access/index.html)
+
+Lo primero es actualizar los paquetes de sistema Linux (Debian).
+`you@yourpc:~$ sudo apt-get update`
+
+![image](https://user-images.githubusercontent.com/59983109/203694027-01c3852e-182d-4b33-a34d-5d89b27ca5a6.png)
+
+Una vez cargados los paquetes del sistema operativo se procede a generar las llaves publica y privada para la conexión SSH. Posterior a la creación de las llaves se procede a copiar la llave pública en el apartado SSH Keys del FIF IOT-LAB, finalizado este proceso se valida la conexión SSH en la maquina virtual con dirección al sitio de pruebas de Strasbourg.
+
+```
+you@yourpc:~$ ssh-keygen -t rsa
+you@yourpc:~$ ls ~/.ssh/
+you@yourpc:~$ cat ~/.ssh/id_rsa.pub
+```
+![image](https://user-images.githubusercontent.com/59983109/203695597-2f3aab35-fcde-4826-8aaa-66a016f881fc.png) 
+![image](https://user-images.githubusercontent.com/59983109/203695736-c6c3f43f-2c68-4c7e-9998-c3f9ddaf9678.png)
+![image](https://user-images.githubusercontent.com/59983109/203695754-8ff7531a-adfb-4312-a5aa-1367d6bf47a1.png)
+
+
