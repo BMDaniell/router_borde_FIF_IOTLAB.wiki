@@ -16,7 +16,7 @@
 ### Enlaces Útiles :
 
 - [Información de código](https://iot-lab.github.io/docs/os/riot/)
-- Video Tutorial
+* [Video Tutorial](https://youtu.be/R6kZJLEJBes)
 ### Visión General
 
 Este es un proyecto realizado para la asignatura de Internet de las Cosas, en la Universidad Técnica del Norte. El objetivo del mismo es visualizar la emulación de una pequeña red de sensores a fin de comprender su funcionamiento y aplicación, en esta ocasión con la ayuda del laboratorio virtual FIF IOT-LAB el cual brinda una alternativa para lograr acceder a las 
