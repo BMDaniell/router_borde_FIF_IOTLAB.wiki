@@ -1,6 +1,8 @@
 # Emulación y configuración de Border Router usando nodos OpenMote-b en el sitio de pruebas Strasbourg del laboratorio FIF IOT-LAB
 ![image](https://user-images.githubusercontent.com/59983109/203699009-000d6ea1-7ff1-48b1-9cef-bcd2b33ddfe7.png)
 
+***
+
 **Hardware components**
 - Laptop
 
@@ -8,6 +10,8 @@
 
 - Maquina Virtual Linux
 - FIT IOT-LAB
+
+***
 
 ### Enlaces Útiles :
 
@@ -39,5 +43,22 @@ you@yourpc:~$ cat ~/.ssh/id_rsa.pub
 ![image](https://user-images.githubusercontent.com/59983109/203695597-2f3aab35-fcde-4826-8aaa-66a016f881fc.png) 
 ![image](https://user-images.githubusercontent.com/59983109/203695736-c6c3f43f-2c68-4c7e-9998-c3f9ddaf9678.png)
 ![image](https://user-images.githubusercontent.com/59983109/203695754-8ff7531a-adfb-4312-a5aa-1367d6bf47a1.png)
+
+Una vez generada y cargada la llave es posible establecer la conexión entre la maquina virtual y el banco de pruebas Strasbourg en FIF-IOTLAB con la ayuda del siguiente comando:
+
+`you@yourpc:~$ ssh <login>@grenoble.iot-lab.info # replace <login> by your iot-lab login`
+![image](https://user-images.githubusercontent.com/59983109/203700713-924c7cad-2260-4e72-98c4-336f7f9855b5.png)
+
+# Firmware para Router de borde.
+Una vez establecida la conexión se procede a realizar la configuración dentro del entorno remoto, para lo cual se clona el repositorio de iot-lab , dentro del cual se encuentran varios ejemplos ya establecidos y que pueden ser ejecutados en el hardware del laboratorio, y los que nos ayudaran desarrollar el laboratorio.
+
+`you@yourpc:~$ ssh <login>@<site>.iot-lab.info`
+
+`<login>@<site>~$ git clone https://github.com/iot-lab/iot-lab.git`
+
+`<login>@<site>~$ cd iot-lab`
+
+`<login>@<site>:~/iot-lab$ make`
+
 
 
