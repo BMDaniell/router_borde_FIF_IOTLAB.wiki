@@ -49,16 +49,22 @@ Una vez generada y cargada la llave es posible establecer la conexión entre la 
 `you@yourpc:~$ ssh <login>@grenoble.iot-lab.info # replace <login> by your iot-lab login`
 ![image](https://user-images.githubusercontent.com/59983109/203700713-924c7cad-2260-4e72-98c4-336f7f9855b5.png)
 
-# Firmware para Router de borde.
+## Firmware para Router de borde.
 Una vez establecida la conexión se procede a realizar la configuración dentro del entorno remoto, para lo cual se clona el repositorio de iot-lab , dentro del cual se encuentran varios ejemplos ya establecidos y que pueden ser ejecutados en el hardware del laboratorio, y los que nos ayudaran desarrollar el laboratorio.
 
-`you@yourpc:~$ ssh <login>@<site>.iot-lab.info`
+```you@yourpc:~$ ssh <login>@<site>.iot-lab.info
+   <login>@<site>~$ git clone https://github.com/iot-lab/iot-lab.git
+   <login>@<site>~$ cd iot-lab
+   <login>@<site>:~/iot-lab$ make
+```
 
-`<login>@<site>~$ git clone https://github.com/iot-lab/iot-lab.git`
+![image](https://user-images.githubusercontent.com/59983109/203701792-39bdbdf4-e527-493b-b1ec-dd4edb5a6a5f.png)
 
-`<login>@<site>~$ cd iot-lab`
+En este caso se hará uso del hardware mencionado anteriormente el OpenMote-b que se encuentra dentro de FIF IOT-LAB, el cual cumple con el estándar IEEE 802.15.4 que se esta analizando, adicional se hará uso del sistema operativo Riot OS para la compilación y que es compatible con el hardware elegido, para lo cual digitamos los siguientes comandos:
 
-`<login>@<site>:~/iot-lab$ make`
-
-
+```<login>@<site>~$ make setup-riot 
+   <login>@<site>~$ cd parts/RIOT/examples
+   <login>@<site>~$ ls
+````
+![image](https://user-images.githubusercontent.com/59983109/203702227-6ab4cdba-d421-4edd-b971-9919dd4e7678.png)
 
