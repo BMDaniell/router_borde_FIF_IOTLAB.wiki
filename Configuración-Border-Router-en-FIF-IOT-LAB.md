@@ -120,6 +120,7 @@ En el comando, al ingresar el apartado de openmoteb-5 debe ubicar el número de 
 ![image](https://user-images.githubusercontent.com/59983109/203717880-0264857a-3315-4ceb-b03b-72af8db9f02c.png)
 
 ## Asignación y carga de firmware en nodos clientes y Router de Borde creados.
+Una vez creados los firmware y configurada la red, se procede a cargar cada firmware en el nodo elegido para el Border Router y los nodos clientes como corresponde
 * Router de Borde
 ![image](https://user-images.githubusercontent.com/59983109/203718482-d89c0b91-f67d-49e4-9196-613d66c2048d.png)
 
