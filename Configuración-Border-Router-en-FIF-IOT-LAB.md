@@ -19,7 +19,7 @@
 * [Video Tutorial](https://youtu.be/R6kZJLEJBes)
 ### Visión General
 
-Este es un proyecto realizado para la asignatura de Internet de las Cosas, en la Universidad Técnica del Norte. El objetivo del mismo es visualizar la emulación de una pequeña red de sensores a fin de comprender su funcionamiento y aplicación, en esta ocasión con la ayuda del laboratorio virtual FIF IOT-LAB el cual brinda una alternativa para lograr acceder a las 
+Este es un proyecto realizado para la asignatura de Internet de las Cosas de la carrera de Ingenieria en Telecomunicaciones de la Universidad Técnica del Norte. El objetivo del mismo es visualizar la emulación de una pequeña red de sensores a fin de comprender su funcionamiento y aplicación, en esta ocasión con la ayuda del laboratorio virtual FIF IOT-LAB el cual brinda una alternativa para lograr acceder a las 
 
 configuraciones de hardware reales y lograr visualizar su funcionamiento. En la topología se plantea tres nodos de los cuales uno tomara el papel de Router de Borde y dos restantes de nodos clientes, el router de borde asignara mediante DHCP un direccionamiento a cada nodo cliente a fin de facilitar la comunicación entre estos. El hardware usado será OpenMote-b con el sistema operativo RIOT OS. A continuación se mostrara paso a paso cada una de las configuraciones y la verificación de conexión final.
 
