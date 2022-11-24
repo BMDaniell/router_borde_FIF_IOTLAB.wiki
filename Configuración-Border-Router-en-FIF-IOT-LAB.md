@@ -77,3 +77,9 @@ Para el border router procederemos a buscar el ejemplo `gnrc_border_router`, pro
     BOARD=openmote-b clean all
 ```
 ![image](https://user-images.githubusercontent.com/59983109/203707026-9d799f47-72ea-4d3e-aee9-038a8bb1e8bf.png)
+
+Una vez que el ejemplo ha sido compilado, se crea el archivo de extensión .elf, el mismo que es el firmware que se debe cargar en el nodo del laboratorio, por lo cual es necesario descargar este archivo en nuestro almacenamiento local, debido a que se encuentra en el almacenamiento remoto. Así, en este espacio se desarrolla dos opciones con las cuales puede descargar el firmware creado.
+Para lo cual se hace uso del comando `scp` con el cual se puede copiar archivos o directorios entre sistema local y un sistema remoto, y entre dos sistemas remotos.
+
+![image](https://user-images.githubusercontent.com/59983109/203707801-a19a562d-a1f8-494e-95d5-106a04310af2.png)
+
