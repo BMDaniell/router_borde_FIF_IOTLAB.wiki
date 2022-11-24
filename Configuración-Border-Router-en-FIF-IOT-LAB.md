@@ -70,3 +70,10 @@ En este caso se hará uso del hardware mencionado anteriormente el OpenMote-b qu
 
 ## Firmware para Border Router.
 Para el border router procederemos a buscar el ejemplo `gnrc_border_router`, procediendo a cargarlo y compilarlo en la placa openmote-b especificando las características de compilación: velocidad de símbolos y canal en el que trabajará. 
+```
+   <login>@<site>~$ cd parts/RIOT/examples/gnrc_border_router
+   <login>@<site>~$ source /opt/riot.source
+   <login>@<site>~$ make ETHOS_BAUDRATE=115200 DEFAULT_CHANNEL=21 
+    BOARD=openmote-b clean all
+```
+![image](https://user-images.githubusercontent.com/59983109/203707026-9d799f47-72ea-4d3e-aee9-038a8bb1e8bf.png)
