@@ -49,7 +49,7 @@ Una vez generada y cargada la llave es posible establecer la conexión entre la 
 `you@yourpc:~$ ssh <login>@grenoble.iot-lab.info # replace <login> by your iot-lab login`
 ![image](https://user-images.githubusercontent.com/59983109/203700713-924c7cad-2260-4e72-98c4-336f7f9855b5.png)
 
-## Firmware para Router de borde.
+## Carga de elementos de iIOT-LAB banco de pruebas(Strasbourg)
 Una vez establecida la conexión se procede a realizar la configuración dentro del entorno remoto, para lo cual se clona el repositorio de iot-lab , dentro del cual se encuentran varios ejemplos ya establecidos y que pueden ser ejecutados en el hardware del laboratorio, y los que nos ayudaran desarrollar el laboratorio.
 
 ```you@yourpc:~$ ssh <login>@<site>.iot-lab.info
@@ -68,3 +68,5 @@ En este caso se hará uso del hardware mencionado anteriormente el OpenMote-b qu
 ````
 ![image](https://user-images.githubusercontent.com/59983109/203702227-6ab4cdba-d421-4edd-b971-9919dd4e7678.png)
 
+## Firmware para Border Router.
+Para el border router procederemos a buscar el ejemplo `gnrc_border_router`, procediendo a cargarlo y compilarlo en la placa openmote-b especificando las características de compilación: velocidad de símbolos y canal en el que trabajará. 
