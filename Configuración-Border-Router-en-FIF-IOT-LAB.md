@@ -46,7 +46,7 @@ you@yourpc:~$ cat ~/.ssh/id_rsa.pub
 
 Una vez generada y cargada la llave es posible establecer la conexión entre la maquina virtual y el banco de pruebas Strasbourg en FIF-IOTLAB con la ayuda del siguiente comando:
 
-`you@yourpc:~$ ssh <login>@grenoble.iot-lab.info # replace <login> by your iot-lab login`
+`you@yourpc:~$ ssh <login>@strasbourg.iot-lab.info # replace <login> by your iot-lab login`
 ![image](https://user-images.githubusercontent.com/59983109/203700713-924c7cad-2260-4e72-98c4-336f7f9855b5.png)
 
 ## Carga de elementos de iIOT-LAB banco de pruebas(Strasbourg)
@@ -130,8 +130,12 @@ Para los dos nodos de la topología, usaremos el mismo firmware, es decir el mis
 
 ## Verificación y Finalización del Experimento
 Una vez cargado todos los elementos y el laboratorio en marcha procedemos hacer clic en el icono de play de cada uno de los nodos, posterior a esto se abre el terminal de los nodos clientes y procedemos a reset para lograr utilizarlos.
-![6](https://user-images.githubusercontent.com/59983109/203723728-2d42705e-43fe-4749-99c7-df5cc07e2147.png)
-![7](https://user-images.githubusercontent.com/59983109/203723773-df789ba4-9a3d-47ea-b35a-7fee528cb2d2.png)
+
+![image](https://user-images.githubusercontent.com/59983109/203754606-9f357dae-70da-4a90-afbc-e30d15d16d40.png)
+
+![image](https://user-images.githubusercontent.com/59983109/203754795-4b4eb500-edab-4bc4-acf8-3d669758ab27.png)
+
+
 Para validar las configuraciones y el direccionamiento IPv6 se usa el comando `ifconfig 7` en cada una de las terminales cliente.
 
 Para finalizar usamos el comando ping6 `dirección ip del otro nodo`%7 y verificamos que exista una conexión correcta mediante la visualización de envió de datos.
@@ -139,3 +143,4 @@ Para finalizar usamos el comando ping6 `dirección ip del otro nodo`%7 y verific
    ifconfig 7
    ping6 2a07:2e40:fffe:ff:aca8d:fee1:60ee:d2dc%7
 ```
+![image](https://user-images.githubusercontent.com/59983109/203754071-4c4232d5-6a99-4033-8321-860c350c8099.png)
