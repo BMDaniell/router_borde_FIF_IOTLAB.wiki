@@ -125,8 +125,12 @@ Una vez creados los firmware y configurada la red, se procede a cargar cada firm
 ![image](https://user-images.githubusercontent.com/59983109/203718482-d89c0b91-f67d-49e4-9196-613d66c2048d.png)
 
 * Nodos cliente
+![5](https://user-images.githubusercontent.com/59983109/203723690-ee656530-0d34-41ef-8096-d03953f5ce59.png)
 
 ## Verificación y Finalización del Experimento
+![6](https://user-images.githubusercontent.com/59983109/203723728-2d42705e-43fe-4749-99c7-df5cc07e2147.png)
+![7](https://user-images.githubusercontent.com/59983109/203723773-df789ba4-9a3d-47ea-b35a-7fee528cb2d2.png)
+
 ```
    ifconfig 7
    ping6 2a07:2e40:fffe:ff:aca8d:fee1:60ee:d2dc%7
