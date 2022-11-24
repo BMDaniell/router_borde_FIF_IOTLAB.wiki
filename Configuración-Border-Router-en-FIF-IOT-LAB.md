@@ -107,10 +107,8 @@ Una vez realizadas las configuraciones y creación de los archivos firmware se p
 ![image](https://user-images.githubusercontent.com/59983109/203715230-ae991e59-575c-4000-b916-7fbdc98fbe9f.png)
 ![image](https://user-images.githubusercontent.com/59983109/203715403-338b4c77-c1e3-4413-8d16-fdfd6d7907f5.png)
 ![image](https://user-images.githubusercontent.com/59983109/203715831-646f9f09-5f50-4b44-9f56-a82214460c92.png)
-
-
-
-
+![image](https://user-images.githubusercontent.com/59983109/203716039-68412c26-394a-4b16-bdfe-7f45a4c9cce1.png)
+![image](https://user-images.githubusercontent.com/59983109/203716482-06560612-4d4d-4473-a980-30b13522f2a2.png)
 
 ## Configuración de red para el Router de Borde
 ## Asignación y carga de firmware en nodos clientes y Router de Borde creados.
