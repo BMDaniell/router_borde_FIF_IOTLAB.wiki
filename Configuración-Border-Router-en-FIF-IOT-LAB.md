@@ -125,12 +125,16 @@ Una vez creados los firmware y configurada la red, se procede a cargar cada firm
 ![image](https://user-images.githubusercontent.com/59983109/203718482-d89c0b91-f67d-49e4-9196-613d66c2048d.png)
 
 * Nodos cliente
+Para los dos nodos de la topología, usaremos el mismo firmware, es decir el mismo archivo .elf ejecutado del ejemplo `gnrc_networking`. 
 ![5](https://user-images.githubusercontent.com/59983109/203723690-ee656530-0d34-41ef-8096-d03953f5ce59.png)
 
 ## Verificación y Finalización del Experimento
+Una vez cargado todos los elementos y el laboratorio en marcha procedemos hacer clic en el icono de play de cada uno de los nodos, posterior a esto se abre el terminal de los nodos clientes y procedemos a reset para lograr utilizarlos.
 ![6](https://user-images.githubusercontent.com/59983109/203723728-2d42705e-43fe-4749-99c7-df5cc07e2147.png)
 ![7](https://user-images.githubusercontent.com/59983109/203723773-df789ba4-9a3d-47ea-b35a-7fee528cb2d2.png)
+Para validar las configuraciones y el direccionamiento IPv6 se usa el comando `ifconfig 7` en cada una de las terminales cliente.
 
+Para finalizar usamos el comando ping6 `dirección ip del otro nodo`%7 y verificamos que exista una conexión correcta mediante la visualización de envió de datos.
 ```
    ifconfig 7
    ping6 2a07:2e40:fffe:ff:aca8d:fee1:60ee:d2dc%7
