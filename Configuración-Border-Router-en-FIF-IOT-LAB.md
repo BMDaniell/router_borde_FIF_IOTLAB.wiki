@@ -110,9 +110,23 @@ Una vez realizadas las configuraciones y creación de los archivos firmware se p
 ![image](https://user-images.githubusercontent.com/59983109/203716039-68412c26-394a-4b16-bdfe-7f45a4c9cce1.png)
 ![image](https://user-images.githubusercontent.com/59983109/203716482-06560612-4d4d-4473-a980-30b13522f2a2.png)
 
-## Configuración de red para el Router de Borde
+## Configuración de red para el Border Router
+Para que el border router propague el prefijo y direccionamiento IPv6 asignado, es necesario una configuración, para ello nos ubicamos en el directorio donde se encuentra el ejemplo y usamos el comando ethos_uhcpd.py para propagar el direccionamiento. Una vez que ejecute el comando, se aconseja no cerrar el terminal donde lo desarrollo, y tampoco debe cortar este proceso, de modo que para configuraciones siguientes deberá usar otro terminal y realizar el ingreso por ssh otra vez.
+En el comando, al ingresar el apartado de openmoteb-5 debe ubicar el número de su nodo en la simulación. Además, en caso de que no funcione el comando, puede cambiar el puerto tap0, puede ir variando tap1, tap2, tap3, sucesivamente.
+```
+<login>@<site>~$ cd iot-lab/parts/RIOT/examples/gnrc_border_router
+<login>@<site>~$ sudo ethos_uhcpd.py openmoteb-5 tap0 2a07:2e40:fffe:00ff::/64
+```
+![image](https://user-images.githubusercontent.com/59983109/203717880-0264857a-3315-4ceb-b03b-72af8db9f02c.png)
+
 ## Asignación y carga de firmware en nodos clientes y Router de Borde creados.
 * Router de Borde
-* Nodos cliente
-## Verificación y Finalización del Experimento
+![image](https://user-images.githubusercontent.com/59983109/203718482-d89c0b91-f67d-49e4-9196-613d66c2048d.png)
 
+* Nodos cliente
+
+## Verificación y Finalización del Experimento
+```
+   ifconfig 7
+   ping6 2a07:2e40:fffe:ff:aca8d:fee1:60ee:d2dc%7
+```
